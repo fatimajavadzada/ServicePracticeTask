@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\serviceTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\serviceTask.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\serviceTask.AssemblyInfo.cs
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\serviceTask.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\serviceTask\serviceTask\bin\Debug\net8.0\serviceTask.exe
+C:\Users\student\source\repos\serviceTask\serviceTask\bin\Debug\net8.0\serviceTask.deps.json
+C:\Users\student\source\repos\serviceTask\serviceTask\bin\Debug\net8.0\serviceTask.runtimeconfig.json
+C:\Users\student\source\repos\serviceTask\serviceTask\bin\Debug\net8.0\serviceTask.dll
+C:\Users\student\source\repos\serviceTask\serviceTask\bin\Debug\net8.0\serviceTask.pdb
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\serviceTask.dll
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\refint\serviceTask.dll
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\serviceTask.pdb
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\serviceTask.genruntimeconfig.cache
+C:\Users\student\source\repos\serviceTask\serviceTask\obj\Debug\net8.0\ref\serviceTask.dll
